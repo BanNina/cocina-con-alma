@@ -4,45 +4,53 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Menú | Cocina con Alma</title>
+    <link rel="shortcut icon" href="../assets/logo-alma.jpg"/>
+    <link rel="stylesheet" href="../styles/styles.css"/>
   </head>
-  <body>
-    <header>
-      <p>Cocina con Alma</p>
+  <body class="pagina-body">
+    <header class="sitio-header">
+      <a href="../index.html">
+        <img src="../assets/logo-alma.jpg" alt="Logo Alma" class="logo">
+      </a>
+      <p class="marca-nombre">Cocina con Alma</p>
       <nav>
         <ul>
           <li><a href="../index.html">Inicio</a></li>
-          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
-          <li><a href="menu.html">Menú</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="./menu.html" class="enlace-activo">Menú</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
     <main>
-      <h1>Menú</h1>
+      <h1 class="titulo-ppal">Menú</h1>
       <section>
-        <h2>Nuestras viandas</h2>
+        <h2 class="subtitulo">Nuestras viandas</h2>
         <article>
-          <h3>Menú casero del día</h3>
-          <p>
+          <p class="parrafo">
             Opciones variadas que cambian cada semana, siempre elaboradas con
             materia prima fresca y natural.
           </p>
         </article>
         <figure>
           <img
-            src="../img/menu.png"
+            src="../assets/menu.png"
+            class="menu"
             alt="Menu con diferentes opciones para la semana"
           />
-          <figcaption>Preparaciones frescas listas para disfrutar.</figcaption>
+          <figcaption class="parrafo">Preparaciones frescas listas para disfrutar.</figcaption>
         </figure>
       </section>
     </main>
-    <footer>
-      <p>© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
+    <footer class="sitio-footer">
+      <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
       <ul>
-        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/instagram.png" alt="Logo Instagram" class="rrss">
+          </a>
+        </li>
       </ul>
     </footer>
   </body>

@@ -4,43 +4,51 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sobre nosotros | Cocina con Alma</title>
+    <link rel="shortcut icon" href="../assets/logo-alma.jpg"/>
+    <link rel="stylesheet" href="../styles/styles.css"/>
   </head>
-  <body>
-    <header>
-      <p>Cocina con Alma</p>
+  <body class="pagina-body">
+    <header class="sitio-header">
+      <a href="../index.html">
+        <img src="../assets/logo-alma.jpg" alt="Logo Alma" class="logo">
+      </a>
+      <p class="marca-nombre">Cocina con Alma</p>
       <nav>
         <ul>
           <li><a href="../index.html">Inicio</a></li>
-          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
-          <li><a href="menu.html">Menú</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="./sobre-nosotros.html" class="enlace-activo">Sobre nosotros</a></li>
+          <li><a href="./menu.html">Menú</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
     <main>
-      <h1>Sobre nosotros</h1>
+      <h1 class="titulo-ppal">Sobre nosotros</h1>
       <section>
-        <h2>Nuestra historia</h2>
-        <p>
+        <h2 class="subtitulo">Nuestra historia</h2>
+        <p class="parrafo">
           Cocina con Alma nace de la mano de Yanina Banchero y su familia, con
           el deseo de llevar a tu mesa el sabor real de la comida hecha en casa,
           sin apuros y con ingredientes elegidos con cuidado.
         </p>
         <figure>
           <img
-            src="../img/nosotros.png"
+            src="../assets/nosotros.png"
+            class="imagen"
             alt="Ingredientes frescos preparados en la mesada de la cocina familiar"
           />
-          <figcaption>El corazón de Cocina con Alma: nuestra cocina.</figcaption>
         </figure>
       </section>
     </main>
-    <footer>
-      <p>© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
+    <footer class="sitio-footer">
+      <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
       <ul>
-        <li><a href="https://www.instagram.com/pedidos_con_alma" target="_blank">Instagram</a></li>
-        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/instagram.png" alt="Logo Instagram" class="rrss">
+          </a>
+        </li>
       </ul>
     </footer>
   </body>

@@ -2,44 +2,60 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>FAQ | Cocina con Alma</title>
+    <link rel="shortcut icon" href="../assets/logo-alma.jpg"/>
+    <link rel="stylesheet" href="../styles/styles.css"/>
   </head>
-  <body>
-    <header>
-      <p>Cocina con Alma</p>
+  <body class="pagina-body">
+    <header class="sitio-header">
+      <a href="../index.html">
+        <img src="../assets/logo-alma.jpg" alt="Logo Alma" class="logo">
+      </a>
+      <p class="marca-nombre">Cocina con Alma</p>
       <nav>
         <ul>
           <li><a href="../index.html">Inicio</a></li>
-          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
-          <li><a href="menu.html">Menú</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="./menu.html">Menú</a></li>
+          <li><a href="./faq.html" class="enlace-activo">FAQ</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
     <main>
-      <h1>Preguntas frecuentes</h1>
+      <h1 class="titulo-ppal">Preguntas frecuentes</h1>
+      <img
+        src="../assets/faq.jpg"
+        alt="Envases de viandas organizados y listos para entrega"
+        class="genericas"
+      />
       <section>
-        <h2>¿Cómo hacer tu pedido?</h2>
-        <p>
+        <h2 class="subtitulo">¿Cómo hacer tu pedido?</h2>
+        <p class="parrafo">
           Tomamos pedidos con anticipación (24 hs. antes) para asegurar la frescura de cada
-          vianda. Consultanos por el menú semanal y disponibilidad del mismo ya que son pedidos con límite.
+          vianda. Consultanos por el menú semanal y disponibilidad del mismo.
         </p>
-        <figure>
-          <img
-            src="../img/faq.jpg"
-            alt="Envases de viandas organizados y listos para entrega"
-          />
-          <figcaption>Cada vianda se prepara especialmente por encargo.</figcaption>
-        </figure>
+        <h2 class="subtitulo">¿Tienen límite de pedidos o es a granel?</h2>
+        <p class="parrafo">
+          Actualmente trabajamos solo con los pedidos que se toman previamente (es decir, antes del día que se cocinan).
+          Pueden consultar de todas formas por pedidos fuera de horario ya que a veces cocinamos también el menú para casa!
+        </p>
+        <h2 class="subtitulo">¿Hay horario para los pedidos?</h2>
+        <p class="parrafo">
+          Si, estamos trabajando con horarios marcados para no estar cocinando a cualquier hora ya que eso no nos permitiría tener un
+          orden y cuando les llevamos los pedidos salimos una o dos veces máximo en el día.
+        </p>
       </section>
     </main>
-    <footer>
-      <p>© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
+    <footer class="sitio-footer">
+      <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
       <ul>
-        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/instagram.png" alt="Logo Instagram" class="rrss">
+          </a>
+        </li>
       </ul>
     </footer>
   </body>

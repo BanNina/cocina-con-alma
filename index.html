@@ -4,25 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Inicio | Cocina con Alma</title>
+    <link rel="shortcut icon" href="./assets/logo-alma.jpg">
+    <link rel="stylesheet" href="./styles/styles.css">
   </head>
-  <body>
-    <header>
-      <p>Cocina con Alma</p>
+  <body class="pagina-body">
+    <header class="sitio-header">
+      <a href="./index.html">
+        <img src="./assets/logo-alma.jpg" alt="Logo Alma" class="logo">
+      </a>
+      <p class="marca-nombre">Cocina con Alma</p>
       <nav>
         <ul>
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="pages/sobre-nosotros.html">Sobre nosotros</a></li>
-          <li><a href="pages/menu.html">Menú</a></li>
-          <li><a href="pages/faq.html">FAQ</a></li>
-          <li><a href="pages/contacto.html">Contacto</a></li>
+          <li><a href="./index.html" class="enlace-activo">Inicio</a></li>          
+          <li><a href="./pages/sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="./pages/menu.html">Menú</a></li>
+          <li><a href="./pages/faq.html">FAQ</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
     <main>
-      <h1>Cocina con Alma</h1>
+      <h1 class="titulo-ppal">Cocina con Alma</h1>
       <section>
-        <h2>Presentación</h2>
-        <p>
+        <h2 class="subtitulo">Presentación</h2>
+        <p class="parrafo">
           Bienvenidos a Cocina con Alma; somos una pequeña familia que está
           aprendiendo a emprender. Nuestra cocina es el corazón de la casa y así
           como tanto nos gusta cocinar, queremos compartirlo con ustedes con
@@ -30,15 +35,14 @@
         </p>
         <figure>
           <img
-            src="img/alma.png"
-            alt="Logo de Cocina con Alma presentado en imagen"
-          />
-          <figcaption>Comida casera hecha en casa con dedicación.</figcaption>
+            src="./assets/alma.png" class="flyer"
+            alt="Logo de Cocina con Alma presentado en imagen">
+          <figcaption class="parrafo">Comida casera hecha en casa con dedicación.</figcaption>
         </figure>
       </section>
       <section>
-        <h2>Información general</h2>
-        <p>
+        <h2 class="subtitulo">Información general</h2>
+        <p class="parrafo">
           Nuestros productos son totalmente naturales y de calidad, siempre
           brindando a nuestros clientes materia prima de primera para disfrutar
           en cada bocado. La frescura de lo recién hecho mezclado con el amor
@@ -47,12 +51,12 @@
         </p>
       </section>
       <section>
-        <h2>Nuestros servicios y destacados</h2>
+        <h2 class="subtitulo">Nuestros servicios y destacados</h2>
         <ul>
           <li>
             <article>
-              <h3>Viandas semanales</h3>
-              <p>
+              <h3 class="subtitulo">Viandas semanales</h3>
+              <p class="parrafo">
                 Platos equilibrados, frescos y listos para disfrutar en el
                 almuerzo o la cena.
               </p>
@@ -60,8 +64,8 @@
           </li>
           <li>
             <article>
-              <h3>Cocina casera a pedido</h3>
-              <p>
+              <h3 class="subtitulo">Cocina casera a pedido</h3>
+              <p class="parrafo">
                 Preparaciones artesanales hechas al momento para compartir en
                 familia.
               </p>
@@ -70,11 +74,14 @@
         </ul>
       </section>
     </main>
-    <footer>
-      <p>© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
+    <footer class="sitio-footer">
+      <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
       <ul>
-        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank">
+            <img src="./assets/instagram.png" alt="Logo Instagram" class="rrss">
+          </a>
+        </li>
       </ul>
     </footer>
   </body>

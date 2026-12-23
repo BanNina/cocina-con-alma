@@ -1,0 +1,114 @@
+/* 1. Variables y tipografías */
+
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+
+  /* Paleta de colores */
+  --color-fondo: #F5DFCE;
+  --color-superficie: #FFF8F2;
+  --color-texto: #3B2318;
+  --color-acento: #B84A27;
+  /* Familias tipográficas */
+  --fuente-display: "Petit Formal Script", cursive;
+  --fuente-cuerpo: "Raleway", sans-serif;
+}
+
+/* 2. Base y estructura general */
+
+.pagina-body {
+  margin: 12px;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-cuerpo);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.sitio-header,
+.sitio-footer {
+  color: var(--color-texto);
+}
+
+/* 3. Navegación y estados */
+
+.enlace-nav {
+  color: var(--color-texto);
+}
+
+.enlace-nav:visited {
+  color: var(--color-texto);
+}
+
+.enlace-activo,
+.enlace-activo:visited {
+  color: var(--color-acento);
+  font-weight: 600;
+}
+
+/* 4. Tipografía y jerarquía */
+
+.marca-nombre {
+  font-family: var(--fuente-cuerpo);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-texto);
+}
+
+.titulo-ppal {
+  font-family: var(--fuente-display);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-texto);
+}
+
+.subtitulo {
+  font-family: var(--fuente-cuerpo);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-texto);
+}
+
+.parrafo {
+  font-family: var(--fuente-cuerpo);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-texto);
+}
+
+/* 5. Imágenes y medios */
+
+.logo {
+  height: 25vh;
+  width: auto;
+}
+
+.flyer {
+  height: 40vh;
+  width: auto;
+}
+
+.menu {
+  height: 47vh;
+  width: auto;
+}
+
+.imagen {
+  height: 17vh;
+  width: auto;
+}
+
+.genericas {
+  height: 10vh;
+  width: auto;
+}
+
+.rrss {
+  height: 5vh;
+  width: auto;
+}
