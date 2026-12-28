@@ -1,21 +1,26 @@
 /* 1. Variables y tipografías */
-
 @import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-
   /* Paleta de colores */
   --color-fondo: #F5DFCE;
   --color-superficie: #FFF8F2;
   --color-texto: #3B2318;
   --color-acento: #B84A27;
+
   /* Familias tipográficas */
   --fuente-display: "Petit Formal Script", cursive;
   --fuente-cuerpo: "Raleway", sans-serif;
 }
 
-/* 2. Base y estructura general */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+/* 2. Base y estructura general */
 .pagina-body {
   margin: 12px;
   background-color: var(--color-fondo);
@@ -26,13 +31,90 @@
   line-height: 1.4;
 }
 
-.sitio-header,
-.sitio-footer {
+.sitio-header {
+  background-color: var(--color-superficie);
   color: var(--color-texto);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.contenido-principal {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.seccion-bloque {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 24px;
+  padding: 20px;
+  background-color: var(--color-superficie);
+  border-radius: 12px;
+}
+
+.fila-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.seccion-bloque > .caja-info {
+  flex: 0 0 auto;
+  align-self: stretch;
+  padding: 0;
+  background-color: transparent;
+  gap: 0;
+}
+
+.sitio-footer {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  padding: 20px;
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.redes-flex {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+}
+
+.iconos-contacto {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
 }
 
 /* 3. Navegación y estados */
-
 .enlace-nav {
   color: var(--color-texto);
 }
@@ -48,7 +130,6 @@
 }
 
 /* 4. Tipografía y jerarquía */
-
 .marca-nombre {
   font-family: var(--fuente-cuerpo);
   font-size: 17px;
@@ -82,15 +163,18 @@
 }
 
 /* 5. Imágenes y medios */
-
 .logo {
-  height: 25vh;
+  height: 15vh;
   width: auto;
 }
 
 .flyer {
-  height: 40vh;
-  width: auto;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
 }
 
 .menu {
@@ -109,6 +193,8 @@
 }
 
 .rrss {
-  height: 5vh;
-  width: auto;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
