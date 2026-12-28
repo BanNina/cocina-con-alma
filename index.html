@@ -12,37 +12,38 @@
       <a href="./index.html">
         <img src="./assets/logo-alma.jpg" alt="Logo Alma" class="logo">
       </a>
-      <p class="marca-nombre">Cocina con Alma</p>
-      <nav>
+      <nav class="navbar">
         <ul>
-          <li><a href="./index.html" class="enlace-activo">Inicio</a></li>          
-          <li><a href="./pages/sobre-nosotros.html">Sobre nosotros</a></li>
-          <li><a href="./pages/menu.html">Menú</a></li>
-          <li><a href="./pages/faq.html">FAQ</a></li>
-          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li><a href="./index.html" class="enlace-nav enlace-activo">Inicio</a></li>
+          <li><a href="./pages/sobre-nosotros.html" class="enlace-nav">Sobre nosotros</a></li>
+          <li><a href="./pages/menu.html" class="enlace-nav">Menú</a></li>
+          <li><a href="./pages/faq.html" class="enlace-nav">FAQ</a></li>
+          <li><a href="./pages/contacto.html" class="enlace-nav">Contacto</a></li>
         </ul>
       </nav>
     </header>
-    <main>
+    <main class="contenido-principal">
       <h1 class="titulo-ppal">Cocina con Alma</h1>
-      <section>
+      <section class="seccion-bloque">
         <h2 class="subtitulo">Presentación</h2>
-        <p class="parrafo">
-          Bienvenidos a Cocina con Alma; somos una pequeña familia que está
-          aprendiendo a emprender. Nuestra cocina es el corazón de la casa y así
-          como tanto nos gusta cocinar, queremos compartirlo con ustedes con
-          mucho amor.
-        </p>
-        <figure>
-          <img
-            src="./assets/alma.png" class="flyer"
-            alt="Logo de Cocina con Alma presentado en imagen">
-          <figcaption class="parrafo">Comida casera hecha en casa con dedicación.</figcaption>
-        </figure>
+        <div class="fila-flex">
+          <p class="parrafo caja-info">
+            Bienvenidos a Cocina con Alma; somos una pequeña familia que está
+            aprendiendo a emprender. Nuestra cocina es el corazón de la casa y así
+            como tanto nos gusta cocinar, queremos compartirlo con ustedes con
+            mucho amor.
+          </p>
+          <figure class="caja-info">
+            <img
+              src="./assets/alma.png" class="flyer"
+              alt="Logo de Cocina con Alma presentado en imagen">
+            <figcaption class="parrafo">Comida casera hecha en casa con dedicación.</figcaption>
+          </figure>
+        </div>
       </section>
-      <section>
+      <section class="seccion-bloque">
         <h2 class="subtitulo">Información general</h2>
-        <p class="parrafo">
+        <p class="parrafo caja-info">
           Nuestros productos son totalmente naturales y de calidad, siempre
           brindando a nuestros clientes materia prima de primera para disfrutar
           en cada bocado. La frescura de lo recién hecho mezclado con el amor
@@ -50,11 +51,11 @@
           vianda.
         </p>
       </section>
-      <section>
+      <section class="seccion-bloque">
         <h2 class="subtitulo">Nuestros servicios y destacados</h2>
-        <ul>
-          <li>
-            <article>
+        <ul class="fila-flex" style="list-style: none;">
+          <li style="flex: 1 1 280px;">
+            <article class="tarjeta">
               <h3 class="subtitulo">Viandas semanales</h3>
               <p class="parrafo">
                 Platos equilibrados, frescos y listos para disfrutar en el
@@ -62,8 +63,8 @@
               </p>
             </article>
           </li>
-          <li>
-            <article>
+          <li style="flex: 1 1 280px;">
+            <article class="tarjeta">
               <h3 class="subtitulo">Cocina casera a pedido</h3>
               <p class="parrafo">
                 Preparaciones artesanales hechas al momento para compartir en
@@ -76,7 +77,7 @@
     </main>
     <footer class="sitio-footer">
       <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
-      <ul>
+      <ul class="redes-flex" style="list-style: none;">
         <li>
           <a href="https://www.instagram.com/" target="_blank">
             <img src="./assets/instagram.png" alt="Logo Instagram" class="rrss">
