@@ -1,98 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Menú | Cocina con Alma</title>
-    <link rel="shortcut icon" href="../assets/logo-alma.jpg" />
-    <link rel="stylesheet" href="../styles/styles.css" />
-  </head>
-  <body class="pagina-body">
-    <header class="sitio-header">
-      <a href="../index.html">
-        <img src="../assets/logo-alma.jpg" alt="Logo Alma" class="logo" />
-      </a>
-      <nav class="navbar">
-        <ul>
-          <li><a href="../index.html" class="enlace-nav">Inicio</a></li>
-          <li><a href="./menu.html" class="enlace-nav enlace-activo">Menú</a></li>
-          <li><a href="./sobre-nosotros.html" class="enlace-nav">Sobre nosotros</a></li>
-          <li><a href="./faq.html" class="enlace-nav">FAQ</a></li>
-          <li><a href="./contacto.html" class="enlace-nav">Contacto</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main class="contenido-principal">
-      <section class="seccion-bloque grilla-menu">
-        <h1 class="titulo-ppal menu-titulo">Menú</h1>
-        <h2 class="subtitulo menu-subtitulo subtitulo-subrayado">Nuestras viandas</h2>
-        <p class="parrafo menu-texto-viandas">
-          Pensamos cada menú para resolver la semana sin resignar calidad: preparaciones hechas en el momento, con ingredientes reales y el equilibrio justo entre lo cotidiano y lo artesanal.
-        </p>
-        <img
-          src="../assets/menu.png"
-          class="menu menu-flyer"
-          alt="Menu con diferentes opciones para la semana"
-        />
-        <p class="parrafo epigrafes-menu menu-epigrafe">
-          Preparaciones frescas listas para disfrutar.
-        </p>
-        <div class="menu-intro-galeria">
-          <p class="parrafo menu-texto-pedidos">
-            ¡Aquí les dejamos fotos de pedidos que nos han encargado para tentar su paladar!
-          </p>
-          <p class="parrafo menu-texto-panaderia">
-            Además de las viandas, nuestra mesa de panadería reúne clásicos que nacieron de probar y compartir: alfajorcitos, bizcochos, pan con grasa y parmesano, medialunas y croissants.
-          </p>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menú | Cocina con Alma</title>
+  <link rel="shortcut icon" href="../assets/logo-alma.jpg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+
+<body class="pagina-body">
+  <header class="sitio-header">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary w-100">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">
+          <img src="../assets/logo-alma.jpg" alt="Logo Alma" class="logo" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+          aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-lg-end" id="navbarMenu">
+          <ul class="navbar-nav gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link enlace-nav" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link enlace-nav enlace-activo" href="./menu.html">Menú</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link enlace-nav" href="./sobre-nosotros.html">Sobre nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link enlace-nav" href="./faq.html">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link enlace-nav" href="./contacto.html">Contacto</a>
+            </li>
+          </ul>
         </div>
-        <div class="menu-galeria">
-          <img
-            src="../assets/preparaciones/croissants.jpg"
-            class="preparaciones"
-            alt="Croissants recién hechos para disfrutar"
-          />
-          <img
-            src="../assets/preparaciones/alfajorcitos.png"
-            class="preparaciones"
-            alt="Alfajorcitos de maicena"
-          />
-          <img
-            src="../assets/preparaciones/medialunas.png"
-            class="preparaciones"
-            alt="Medialunas"
-          />
-          <img
-            src="../assets/preparaciones/canelones.png"
-            class="preparaciones"
-            alt="Canelones de pollo al champi y verdura"
-          />
-          <img
-            src="../assets/preparaciones/entrecot.png"
-            class="preparaciones"
-            alt="Entrecot de primera con papas y boniatos al horno"
-          />
-          <img
-            src="../assets/preparaciones/empanadas.png"
-            class="preparaciones"
-            alt="Empanadas varias"
-          />
-          <img
-            src="../assets/preparaciones/empanadas-tartas.png"
-            class="preparaciones"
-            alt="Empanadas varias y tarta de verduras"
-          />
-        </div>
-      </section>
-    </main>
-    <footer class="sitio-footer">
-      <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
-      <ul class="redes-flex">
-        <li>
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-            <img src="../assets/instagram.png" alt="Logo Instagram" class="rrss" />
-          </a>
-        </li>
-      </ul>
-    </footer>
-  </body>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenido-principal">
+    <section class="seccion-bloque grilla-menu">
+      <h1 class="titulo-ppal menu-titulo">Menú</h1>
+      <h2 class="subtitulo menu-subtitulo subtitulo-subrayado">Nuestras viandas</h2>
+      <p class="parrafo menu-texto-viandas">
+        Pensamos cada menú para resolver la semana sin resignar calidad: preparaciones hechas en el momento, con
+        ingredientes reales y el equilibrio justo entre lo cotidiano y lo artesanal.
+      </p>
+      <img src="../assets/menu.png" class="menu menu-flyer" alt="Menu con diferentes opciones para la semana" />
+      <p class="parrafo epigrafes-menu menu-epigrafe">
+        Preparaciones frescas listas para disfrutar.
+      </p>
+      <div class="menu-intro-galeria">
+        <p class="parrafo menu-texto-pedidos">
+          ¡Aquí les dejamos fotos de pedidos que nos han encargado para tentar su paladar!
+        </p>
+        <p class="parrafo menu-texto-panaderia">
+          Además de las viandas, nuestra mesa de panadería reúne clásicos que nacieron de probar y compartir:
+          alfajorcitos, bizcochos, pan con grasa y parmesano, medialunas y croissants.
+        </p>
+      </div>
+      <div class="menu-galeria">
+        <img src="../assets/preparaciones/croissants.jpg" class="preparaciones"
+          alt="Croissants recién hechos para disfrutar" />
+        <img src="../assets/preparaciones/alfajorcitos.png" class="preparaciones" alt="Alfajorcitos de maicena" />
+        <img src="../assets/preparaciones/medialunas.png" class="preparaciones" alt="Medialunas" />
+        <img src="../assets/preparaciones/canelones.png" class="preparaciones"
+          alt="Canelones de pollo al champi y verdura" />
+        <img src="../assets/preparaciones/entrecot.png" class="preparaciones"
+          alt="Entrecot de primera con papas y boniatos al horno" />
+        <img src="../assets/preparaciones/empanadas.png" class="preparaciones" alt="Empanadas varias" />
+        <img src="../assets/preparaciones/empanadas-tartas.png" class="preparaciones"
+          alt="Empanadas varias y tarta de verduras" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="sitio-footer">
+    <p class="parrafo">© 2026 Cocina con Alma — Creado por Yanina Banchero. Todos los derechos reservados.</p>
+    <ul class="redes-flex">
+      <li>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="enlace-nav">
+          <img src="../assets/instagram.png" alt="Logo Instagram" class="rrss" />
+        </a>
+      </li>
+    </ul>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+</body>
+
 </html>

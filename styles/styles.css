@@ -2,7 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* Reset */
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -18,6 +20,10 @@
   /* Familias tipográficas */
   --fuente-display: "Petit Formal Script", cursive;
   --fuente-cuerpo: "Raleway", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 /* 2. Base y estructura general */
@@ -39,6 +45,15 @@
   flex-direction: column;
   align-items: center;
   gap: 16px;
+}
+
+.sitio-header .navbar {
+  width: 100%;
+  flex: 1 1 auto;
+}
+
+.sitio-header .navbar.bg-body-tertiary {
+  background-color: transparent !important;
 }
 
 .navbar {
@@ -121,10 +136,22 @@
   border-bottom: 2px solid transparent;
   justify-self: start;
   width: fit-content;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
 }
 
-.enlace-nav:hover {
+.navbar-nav .enlace-nav {
+  width: auto;
+  justify-self: auto;
+}
+
+.enlace-nav:hover,
+.enlace-nav:focus-visible {
+  color: var(--color-texto);
   border-bottom-color: var(--color-texto);
+}
+
+.enlace-nav:active {
+  transform: scale(0.97);
 }
 
 .enlace-activo,
@@ -243,18 +270,18 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   list-style: none;
+  padding-left: 0;
 }
 
 .tarjeta {
   height: 100%;
-  padding: 20px; /* ajustado al >= 20px que pedía la corrección */
+  padding: 20px;
   background-color: var(--color-fondo);
   border-radius: 10px;
   display: grid;
   gap: 8px;
 }
 
-/* Utilidades para sacar estilos inline del HTML */
 .lista-limpia {
   list-style: none;
   padding-left: 0;
@@ -372,3 +399,181 @@
     gap: 18px;
   }
 }
+
+/* 8. Bootstrap / marco-alma */
+.marco-alma {
+  background-color: var(--color-superficie);
+  border: 1px solid rgba(59, 35, 24, 0.14);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.marco-alma .carousel-inner,
+.marco-alma .carousel-item {
+  border-radius: 0;
+}
+
+.marco-alma .carousel-item img,
+.marco-alma .img-carousel,
+#carouselExampleCaptions .carousel-item img {
+  width: 100%;
+  height: 300px;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .marco-alma .carousel-item img,
+  .marco-alma .img-carousel,
+  #carouselExampleCaptions .carousel-item img {
+    height: 210px;
+    max-height: 230px;
+  }
+}
+
+.marco-alma .row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+
+.marco-alma .tarjeta.card {
+  width: 100%;
+  max-width: 22rem;
+  height: 100%;
+  margin-inline: auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-superficie);
+  border: 1px solid rgba(59, 35, 24, 0.14);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.marco-alma .tarjeta.card:hover,
+.marco-alma .tarjeta.card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(59, 35, 24, 0.14);
+  border-color: var(--color-acento);
+}
+
+.marco-alma .tarjeta.card:active {
+  transform: translateY(-1px);
+}
+
+.marco-alma .foto-card,
+.marco-alma .card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  flex: 0 0 auto;
+}
+
+.marco-alma .tarjeta.card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 1.15rem 1.25rem;
+  gap: 0.5rem;
+}
+
+.marco-alma .tarjeta.card .card-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-texto);
+}
+
+.marco-alma .tarjeta.card .card-text {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: var(--color-texto);
+  opacity: 0.88;
+}
+
+.marco-alma .tarjeta.card .btn,
+.marco-alma .tarjeta.card .btn-alma {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* 9. Componentes personalizados de Bootstrap */
+.btn-alma {
+  background-color: var(--color-acento);
+  color: var(--color-superficie);
+  border: 2px solid var(--color-acento);
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.btn-alma:hover,
+.btn-alma:focus-visible {
+  background-color: #8f361a;
+  border-color: #8f361a;
+  color: var(--color-superficie);
+  box-shadow: 0 6px 14px rgba(143, 54, 26, 0.22);
+}
+
+.btn-alma:active {
+  transform: scale(0.97);
+}
+
+.accordion-item {
+  background-color: var(--color-fondo);
+  border-color: rgba(59, 35, 24, 0.16);
+}
+
+.accordion-button {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(--color-fondo);
+  color: var(--color-acento);
+  box-shadow: inset 0 -1px 0 rgba(59, 35, 24, 0.16);
+}
+
+.accordion-button:focus-visible {
+  box-shadow: 0 0 0 0.2rem rgba(184, 74, 39, 0.28);
+}
+
+.accordion-button:active {
+  transform: scale(0.99);
+}
+
+@media (min-width: 1024px) {
+  .sitio-header > .navbar {
+    margin-left: auto;
+  }
+
+  .sitio-header .navbar {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+
+  .sitio-header .navbar .container-fluid {
+    width: 100%;
+  }
+
+  .sitio-header .navbar .navbar-collapse {
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  .sitio-header .navbar .navbar-nav,
+  .sitio-header .navbar ul {
+    margin-left: auto;
+    justify-content: flex-end;
+  }
+}
+
+
