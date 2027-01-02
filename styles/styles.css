@@ -1,6 +1,13 @@
 /* 1. Variables y tipografías */
 @import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 :root {
   /* Paleta de colores */
   --color-fondo: #F5DFCE;
@@ -11,13 +18,6 @@
   /* Familias tipográficas */
   --fuente-display: "Petit Formal Script", cursive;
   --fuente-cuerpo: "Raleway", sans-serif;
-}
-
-/* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
 }
 
 /* 2. Base y estructura general */
@@ -36,7 +36,7 @@
   color: var(--color-texto);
   padding: 20px;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
   gap: 16px;
 }
@@ -48,26 +48,26 @@
 
 .navbar ul {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 12px 24px;
   list-style: none;
 }
 
 .contenido-principal {
-  max-width: 1120px;
+  width: 100%;
   margin: 0 auto;
-  padding: 24px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
+  padding: 20px 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
 }
 
 .seccion-bloque {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
   padding: 20px;
   background-color: var(--color-superficie);
   border-radius: 12px;
@@ -81,8 +81,6 @@
 }
 
 .seccion-bloque > .caja-info {
-  flex: 0 0 auto;
-  align-self: stretch;
   padding: 0;
   background-color: transparent;
   gap: 0;
@@ -94,9 +92,9 @@
   padding: 20px;
   margin-top: 24px;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  flex-wrap: wrap;
+  text-align: center;
   gap: 16px;
 }
 
@@ -115,81 +113,95 @@
 }
 
 /* 3. Navegación y estados */
-.enlace-nav {
-  color: var(--color-texto);
-}
-
+.enlace-nav,
 .enlace-nav:visited {
   color: var(--color-texto);
+  text-decoration: none;
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+  justify-self: start;
+  width: fit-content;
+}
+
+.enlace-nav:hover {
+  border-bottom-color: var(--color-texto);
 }
 
 .enlace-activo,
 .enlace-activo:visited {
   color: var(--color-acento);
   font-weight: 600;
+  border-bottom-color: var(--color-acento);
 }
 
 /* 4. Tipografía y jerarquía */
-.marca-nombre {
-  font-family: var(--fuente-cuerpo);
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.4;
-  color: var(--color-texto);
-}
-
 .titulo-ppal {
   font-family: var(--fuente-display);
-  font-size: 40px;
+  font-size: 36px;
   font-weight: 400;
-  line-height: 1.3;
+  line-height: 1.25;
   color: var(--color-texto);
 }
 
 .subtitulo {
   font-family: var(--fuente-cuerpo);
-  font-size: 25px;
+  font-size: 24px;
   font-weight: 600;
   line-height: 1.3;
   color: var(--color-texto);
+}
+
+.subt-2 {
+  font-size: 20px;
+}
+
+.subtitulo-subrayado {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-texto);
 }
 
 .parrafo {
   font-family: var(--fuente-cuerpo);
   font-size: 17px;
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--color-texto);
+}
+
+.epigrafes-menu {
+  margin-bottom: 8px;
 }
 
 /* 5. Imágenes y medios */
 .logo {
-  height: 15vh;
+  height: 13vh;
   width: auto;
-}
-
-.flyer {
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
   display: block;
 }
 
 .menu {
-  height: 47vh;
-  width: auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .imagen {
-  height: 17vh;
-  width: auto;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
 }
 
-.genericas {
+.faq {
+  align-self: center;
+  width: 10vh;
   height: 10vh;
-  width: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
 }
 
 .rrss {
@@ -197,4 +209,166 @@
   height: 40px;
   object-fit: contain;
   flex-shrink: 0;
+  display: block;
+}
+
+.preparaciones {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* 6. Grid Areas - Inicio (Mobile-First) */
+.grilla-inicio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "hero"
+    "presentacion"
+    "servicios"
+    "cierre";
+  gap: 20px;
+}
+
+.inicio-hero         { grid-area: hero; }
+.inicio-presentacion { grid-area: presentacion; }
+.inicio-servicios    { grid-area: servicios; }
+.inicio-cierre       { grid-area: cierre; }
+
+.grilla-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  list-style: none;
+}
+
+.tarjeta {
+  height: 100%;
+  padding: 20px; /* ajustado al >= 20px que pedía la corrección */
+  background-color: var(--color-fondo);
+  border-radius: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+/* Utilidades para sacar estilos inline del HTML */
+.lista-limpia {
+  list-style: none;
+  padding-left: 0;
+}
+
+.columna-flex {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+/* 7. Grid Areas - Menú (Mobile-First) */
+.grilla-menu {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "titulo"
+    "subtitulo"
+    "viandas"
+    "flyer"
+    "epigrafe"
+    "intro-galeria"
+    "galeria";
+  gap: 20px;
+  align-items: start;
+}
+
+.menu-titulo        { grid-area: titulo; }
+.menu-subtitulo     { grid-area: subtitulo; }
+.menu-texto-viandas { grid-area: viandas; max-width: 75ch; }
+.menu-epigrafe      { grid-area: epigrafe; text-align: center; }
+.menu-intro-galeria { grid-area: intro-galeria; max-width: 75ch; display: grid; gap: 10px; }
+.menu-galeria       { grid-area: galeria; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+
+.menu-flyer {
+  grid-area: flyer;
+  justify-self: center;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .contenido-principal {
+    padding: 24px 20px;
+  }
+
+  .grilla-cards,
+  .menu-galeria {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .sitio-header,
+  .sitio-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .navbar ul {
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+
+  .titulo-ppal {
+    font-size: 40px;
+  }
+
+  .grilla-inicio {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "hero         hero"
+      "presentacion cierre"
+      "servicios    servicios";
+    gap: 24px;
+  }
+
+  .grilla-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .grilla-menu {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    grid-template-areas:
+      "titulo        titulo"
+      "subtitulo     subtitulo"
+      "viandas       viandas"
+      "flyer         flyer"
+      "epigrafe      epigrafe"
+      "intro-galeria intro-galeria"
+      "galeria       galeria";
+    gap: 24px;
+  }
+
+  .menu-subtitulo,
+  .menu-texto-viandas {
+    justify-self: center;
+    text-align: center;
+  }
+
+  .menu-flyer {
+    justify-self: center;
+  }
+
+  .menu-galeria {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
 }
